@@ -21,7 +21,7 @@ var closeSettingsBtn = document.querySelector("#close-settings"); // Button to c
 var fontInbut = document.querySelector(".font-container"); // Container for font selection buttons
 var savedFont = ""; // Stores the currently selected font family from localStorage
 var themeSwitcherContainer = document.querySelector("#theme-switcher"); // Container for theme color selection buttons
-var themes = [ 
+var themes = [
   {
     title: "Purple Blue",
     colorPrimary: "#6366f1",
@@ -64,7 +64,7 @@ var themes = [
     colorAccent: "#fbbf24",
     background: "linear-gradient(135deg, rgb(245, 158, 11), rgb(234, 88, 12))",
   },
-];// Array of available color themes
+]; // Array of available color themes
 var defaultClass = // Default CSS classes for theme buttons
   "w-12 h-12 rounded-full cursor-pointer transition-transform hover:scale-110 border-2 border-slate-200 dark:border-slate-700 hover:border-primary shadow-sm";
 var activeClass = // Active CSS classes for the currently selected theme button
